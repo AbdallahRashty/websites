@@ -1,0 +1,13 @@
+.listt{
+    padding-top: 100px;
+}
+.listt li{
+    list-style: none;
+    font-size: larger;
+}
+.listt a{
+    text-decoration: none;
+}
+.item_place{
+    height: 800px;
+}

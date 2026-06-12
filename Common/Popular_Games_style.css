@@ -1,0 +1,23 @@
+.popular_box{
+    float: right;
+    margin-top: 100px;
+    background-color: transparent;
+    width: 25%;
+    height: 1400px;
+}
+.gamep{
+    max-height: 400px;
+    max-width: 700px;
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.thedispimg{
+    height: auto;
+    width: 100%;
+    transition: 0.5s;
+    overflow: hidden;
+}
+.thedispimg:hover{
+    transform: scale(1.3);
+}

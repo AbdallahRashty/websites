@@ -1,0 +1,105 @@
+*{
+    color: white;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+@supports(scrollbar-width: thin){
+    /*for fierfox*/
+    body{
+        scrollbar-width: thin;
+        scrollbar-color: #00CFCF;
+    }
+}
+body{
+    height: 100%;
+    background: #1e1e1e;
+    margin: 0;
+    text-align: center;
+    overflow-x: auto;
+    background-image: url("../Resorses/website_images/383202741_229065110173267_1451184798684039882_n.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    object-fit: cover;
+    padding-top: 4%;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.first_ad{
+    background-color: rgba(0, 0, 0, 0.8);
+    position: fixed;
+    opacity: 0;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: -1;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.first_ad.open{
+    opacity: 1;
+    z-index: 10;
+}
+.exit{
+    position: fixed;
+    top: 10%;
+    right: 10%;
+    background-color: transparent;
+    font-size: 40px;
+}
+.ad_imge{
+    width: 400px;
+}
+.rando_ads{
+    background-color: rgba(255, 255, 255, 0.6);
+    position: fixed;
+    opacity: 0;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: -1;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rando_ads.open{
+    opacity: 1;
+    z-index: 5;
+}
+.exit2{
+    position: fixed;
+    top: 10%;
+    right: 10%;
+    background-color: transparent;
+    font-size: 40px;
+}
+.ad_imge2{
+    width: 500px;
+    height: auto;
+}
+.thedispimg:hover{
+    transform: scale(1.3);
+}
+::-webkit-scrollbar{
+    background-color: #00CFCF;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #1e1e1e;
+    border-radius: 10px;
+}
+.vl{
+    margin-top: 60px;
+}

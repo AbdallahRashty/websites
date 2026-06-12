@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+}
+.itembox{
+    display: flex;
+    justify-content: space-between;
+    padding: 0%;
+}
+.item_place{
+    border: 1px solid #00CFCF;
+    margin-top: 100px;
+    height: 4500px;
+    width: 70%;
+    background-color: #1e1e1e;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+.show_games_box{
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+}
+.cards_container{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ccard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.image{
+    width: 200px;
+    height: 400px;
+    position: relative;
+    margin: 5px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+.image1{
+    background-image: url("/Resorses/Games images/1ARMORED_CORE__VI_FIRES_OF_RUBICON/armored-core-vi-fires-of-rubicon-agnostic__35966.png");
+}
+.image2{
+    background-image: url("/Resorses/Games images/2ELDEN RING-PLAZA/0Jz6uJLxOK7JOMMfcfHFBi1D.webp");
+}
+.image3{
+    background-image: url("/Resorses/Games images/3Sea of Thieves/mL7147_1024x1024.webp");
+}
+.image4{
+    background-image: url("/Resorses/Games images/4Diplomacy Is Not An Option/diplomacy-is-not-an-option-h7dw1.png");
+}
+
+.image:hover{
+    width: 300px;
+    cursor: pointer;
+}
+.cards_container:hover .image{
+    width: 150px;
+    transition: 0.5s;
+}
+.cards_container .image:hover{
+    width: 300px;
+    transition: 0.5s;
+}
+.game{
+    max-height: 400px;
+    max-width: 700px;
+    margin-top: 40px;
+    margin-bottom: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.thedispimg{
+    height: 100%;
+    width: 100%;
+    transition: 0.5s;
+    overflow: hidden;
+}
